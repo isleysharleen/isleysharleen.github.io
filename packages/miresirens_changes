@@ -1,3 +1,20 @@
+[B]Mire Sirens v1.0.34[/B]
+
+- Resume points: clearing now uses MDBList's scrobble/clear (finished episodes, Start Over and Clear Progress were failing and leaving old resume points behind)
+- Resume jumps to the exact saved spot instead of a rounded whole percent
+- Finishing an episode no longer holds up the next-episode countdown
+- Mark Unwatched and Undrop now use MDBList's documented calls (sync/watched/remove, sync/dropped/remove)
+- In Progress: counts only distinct regular-season aired episodes (specials/duplicates no longer make a show look finished)
+- In Progress: a failed TMDB lookup is no longer cached for 24 hours; lookups limited to 15 at a time
+- New: Tools > Database & Cache Maintenance > Show In Progress Diagnostics (also saved to in_progress_diagnostics.txt)
+- MDBList daily limit: stops right away with a clear message; Show Last MDBList Error shows calls left today
+- Watch history fetched in bigger pages (fewer daily MDBList calls)
+- Startup service no longer dies if one startup step errors
+- Built-in updater: no longer offers older versions, looks in the correct repo folder
+- Fixed Set View and Clear Local Bookmarks
+
+---
+
 [B]Mire Sirens v1.0.2[/B]
 [I]Trakt Watched-Sync & In-Progress Pagination Fix[/I]
 

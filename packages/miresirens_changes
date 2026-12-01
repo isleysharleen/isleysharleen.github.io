@@ -1,3 +1,11 @@
+[B]Mire Sirens v1.0.35[/B]
+
+- Fixed AV1 detection: files named like ...WEB.AV1-GROUP.mkv are now labelled AV1 and caught by the AV1 Files Filter
+- The Shield can't hardware-decode AV1 (picture freezes while sound plays, jumps ahead, rewinds land in big chunks)
+- To block AV1 files: Settings > Results > Sorting and Filtering > AV1 Files Filter > Exclude
+
+---
+
 [B]Mire Sirens v1.0.34[/B]
 
 - Resume points: clearing now uses MDBList's scrobble/clear (finished episodes, Start Over and Clear Progress were failing and leaving old resume points behind)

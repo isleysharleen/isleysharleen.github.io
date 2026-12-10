@@ -1,3 +1,16 @@
+[B]Mire Sirens v1.0.36[/B]
+
+- Fixed shows now and then vanishing from Collection, In Progress, Next Episodes and Calendar
+- A Collection or watch history that MDBList only half-sent is never kept: your last complete copy is shown instead and MDBList is asked again 15 minutes later
+- Timeouts and dropped connections when reading from MDBList are retried twice
+- MDBList's 5-minute request limit is no longer mistaken for the daily limit; short waits are waited out
+- Show Last MDBList Error now says whether it was the 5-minute limit or the daily limit
+- Watch history is read the way MDBList's own addons read it now (cursor paging, 1000 rows a page)
+- A Calendar built while a show couldn't be loaded is kept 10 minutes instead of an hour
+- Nothing in this update adds, removes or drops anything on MDBList
+
+---
+
 [B]Mire Sirens v1.0.35[/B]
 
 - Fixed AV1 detection: files named like ...WEB.AV1-GROUP.mkv are now labelled AV1 and caught by the AV1 Files Filter
